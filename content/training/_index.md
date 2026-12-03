@@ -38,7 +38,7 @@ content_blocks:
     youtube_video_id: ''
     button:
       enabled: true
-      button_url: https://www.linkedin.com/events/7519517463605342208?viewAsMember=true
+      button_url: https://events.teams.microsoft.com/event/366feba9-c8fe-4108-a070-f687186c767b@e1dcf5b3-77cd-4cb1-b556-580fb5146198
       button_text: Register Now
       open_in_new_tab: true
     background_color: gray
