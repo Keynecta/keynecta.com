@@ -26,7 +26,7 @@ content_blocks:
       button_text:
       open_in_new_tab: false
   - _bookshop_name: media-text
-    preheading: ''
+    preheading:
     heading: The Compliance Coach
     body: Virtual training series for supervisors and safety leaders. Each session
       covers a dedicated OSHA compliance topic and will review the necessary
